@@ -2,11 +2,21 @@
 
 # BaoXtra AI | Product Showcase
 
-English · [Tiếng Việt](README.vi.md) · [CI Verifier Lite](docs/ci-verifier-lite.md) · [Brand assets](docs/brand.md)
+English · [Tiếng Việt](README.vi.md) · [Skill catalog](docs/skill-catalog.md) · [CI Verifier Lite](docs/ci-verifier-lite.md) · [Brand assets](docs/brand.md)
 
 **Evidence-first workflows for AI-assisted software development.**
 
 BaoXtra develops modular AI skills designed to help developers inspect plans, test results and verification evidence without granting agents authority to release software automatically.
+
+## Choose a skill
+
+| Skill | Use it when you need to | Pilot status |
+| --- | --- | --- |
+| [CI Verifier Lite](docs/ci-verifier-lite.md) | Review GitHub Actions run metadata | 33 local cases passed; one read-only demonstration |
+| [Task DAG Planner Lite](docs/skill-catalog.md#task-dag-planner-lite-v100) | Validate a task dependency plan | 18 local synthetic cases passed |
+| [Evidence Checker Lite](docs/skill-catalog.md#evidence-checker-lite-v100) | Compare test evidence against an expected digest | 22 local synthetic cases passed |
+
+All three are standalone pilot candidates, not marketplace releases. See the [catalog](docs/skill-catalog.md) for prerequisites, examples and limitations.
 
 ## Product in development
 
@@ -54,7 +64,7 @@ These results do not establish software correctness, security certification or r
 
 ## Next steps
 
-We are preparing a limited pilot using authorized read-only GitHub access and synthetic or public test evidence. Future products may address developer planning, test preparation and multi-agent review, subject to technical validation.
+We are preparing a limited pilot using authorized read-only GitHub access and synthetic or public test evidence. Standalone dependency planning and offline evidence checking pilots are also prepared. Full developer, tester and multi-agent orchestration products remain on the roadmap.
 
 ## About
 

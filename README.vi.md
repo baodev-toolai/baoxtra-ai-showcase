@@ -2,11 +2,21 @@
 
 # BaoXtra AI | Giới thiệu sản phẩm
 
-[English](README.md) · Tiếng Việt · [CI Verifier Lite](docs/ci-verifier-lite.md) · [Nhận diện](docs/brand.md)
+[English](README.md) · Tiếng Việt · [Danh mục Skill](docs/skill-catalog.md) · [CI Verifier Lite](docs/ci-verifier-lite.md) · [Nhận diện](docs/brand.md)
 
 **AI Automation dựa trên bằng chứng — con người phê duyệt.**
 
 BaoXtra phát triển các AI Skill chuyên biệt để hỗ trợ lập kế hoạch, kiểm thử và đối chiếu bằng chứng phần mềm. Mục tiêu là minh bạch kết quả, không tự động cấp quyền phát hành.
+
+## Chọn Skill theo nhu cầu
+
+| Skill | Nhu cầu | Kiểm thử cục bộ |
+| --- | --- | --- |
+| [CI Verifier Lite](docs/ci-verifier-lite.md) | Đối chiếu metadata GitHub Actions | 33/33; có một demo chỉ đọc |
+| [Task DAG Planner Lite](docs/skill-catalog.md#task-dag-planner-lite-v100) | Lập thứ tự công việc, phát hiện vòng lặp | 18/18 dữ liệu giả lập |
+| [Evidence Checker Lite](docs/skill-catalog.md#evidence-checker-lite-v100) | So khớp bằng chứng với SHA-256 đã biết | 22/22 dữ liệu giả lập |
+
+Các Skill đều là bản ứng viên pilot độc lập, chưa phát hành marketplace. Xem [danh mục](docs/skill-catalog.md) để chọn theo đầu vào, kết quả và giới hạn.
 
 ## Sản phẩm đang thử nghiệm
 
