@@ -16,7 +16,7 @@ BaoXtra develops modular AI skills designed to help developers inspect plans, te
 | [Task DAG Planner Lite](docs/skill-catalog.md#task-dag-planner-lite-v100) | Validate a task dependency plan | 18 local synthetic cases passed |
 | [Evidence Checker Lite](docs/skill-catalog.md#evidence-checker-lite-v100) | Compare test evidence against an expected digest | 22 local synthetic cases passed |
 
-CI Verifier Lite is marked Live as a free Agensi pilot in the creator dashboard on 29 December 2026. The other two are prepared pilot candidates. Actual agent-runtime behavior remains unverified. See the [catalog](docs/skill-catalog.md) for prerequisites, examples and limitations.
+[CI Verifier Lite on Agensi — free pilot](https://www.agensi.io/skills/baoxtra-ci-verifier-lite) is publicly listed as of 29 December 2026. The other two are prepared pilot candidates. Actual agent-runtime behavior remains unverified. See the [catalog](docs/skill-catalog.md) for prerequisites, examples and limitations.
 
 ## Product in development
 
@@ -48,7 +48,7 @@ The verifier fails closed if necessary evidence is missing. It never performs a 
 - Local synthetic tests: 33 passed, 0 failed in the release candidate test suite.
 - Internal read-only live CI metadata demonstration: completed for one selected run.
 - Independent external verification, artifact byte authentication, workflow integrity attestation and marketplace runtime compatibility: not yet verified.
-- Free pilot on Agensi: creator dashboard shows Live on 29 December 2026; independent public listing URL and runtime tests pending.
+- Free pilot on Agensi: [public listing](https://www.agensi.io/skills/baoxtra-ci-verifier-lite) verified on 29 December 2026; platform page reports security scan passed. Actual agent-runtime tests pending.
 
 These results do not establish software correctness, security certification or readiness for production. No release or usage rights are granted by this showcase.
 
@@ -56,7 +56,7 @@ These results do not establish software correctness, security certification or r
 
 | Module | Purpose | Availability |
 | --- | --- | --- |
-| <img src="assets/brand/verifier.png" width="32" alt=""> **CI Verifier Lite** | Read-only CI metadata consistency | Live (creator dashboard); runtime testing pending |
+| <img src="assets/brand/verifier.png" width="32" alt=""> **CI Verifier Lite** | Read-only CI metadata consistency | [Live on Agensi](https://www.agensi.io/skills/baoxtra-ci-verifier-lite); runtime testing pending |
 | <img src="assets/brand/developer.png" width="32" alt=""> Developer | Structured planning and code-review workflow | Roadmap |
 | <img src="assets/brand/tester.png" width="32" alt=""> Tester | Test plans and evidence preparation | Roadmap |
 | <img src="assets/brand/council.png" width="32" alt=""> AI Council | Multi-agent review coordination | Roadmap |

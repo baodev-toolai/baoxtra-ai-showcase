@@ -23,7 +23,7 @@ The verifier blocks missing or inconsistent metadata. Offline matching does not 
 - A read-only internal metadata demonstration matched one selected run.
 - Independent verification and marketplace runtime compatibility are not yet verified.
 
-The Agensi creator dashboard marked the free pilot Live on 29 December 2026. The actual public listing URL, detailed security scan outcome and agent-runtime behavior have not been independently verified. No package download is provided here; a verified listing link will be added when available.
+[Use the free pilot on Agensi](https://www.agensi.io/skills/baoxtra-ci-verifier-lite). The public listing was verified on 29 December 2026 and reports a passed platform security scan. The actual security scan report, independent security review and agent-runtime behavior remain unverified. No package download is provided here.
 
 ## Safety constraints
 
