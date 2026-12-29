@@ -23,7 +23,7 @@ The verifier blocks missing or inconsistent metadata. Offline matching does not 
 - A read-only internal metadata demonstration matched one selected run.
 - Independent verification and marketplace runtime compatibility are not yet verified.
 
-A free pilot is planned, subject to creator approval and platform review. No live listing, download, compatibility guarantee or pricing commitment is provided here.
+A free pilot was submitted to Agensi on 29 December 2026. The creator dashboard showed pending review; publication, security scan outcome and agent-runtime testing remain unverified. No live listing or download is provided here.
 
 ## Safety constraints
 

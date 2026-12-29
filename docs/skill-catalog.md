@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Tiếng Việt](../README.vi.md)
 
-Choose a standalone skill by the job you need to do. These are pilot candidates, not commercial listings. No marketplace availability or compatibility is claimed.
+Choose a standalone skill by the job you need to do. CI Verifier Lite: free pilot submitted 29 December 2026, pending review in the creator dashboard. Task DAG Planner Lite and Evidence Checker Lite: prepared pilot packages, not submitted. No live marketplace availability or compatibility is claimed.
 
 | Skill | Input | Output | Status |
 | --- | --- | --- | --- |
