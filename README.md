@@ -1,0 +1,51 @@
+# BaoXtra AI | Product Showcase
+
+**Evidence-first workflows for AI-assisted software development.**
+
+BaoXtra develops modular AI skills designed to help developers inspect plans, test results and verification evidence without granting agents authority to release software automatically.
+
+## Product in development
+
+### BaoXtra CI Verifier Lite v1.0.0
+
+A read-only assistant skill for checking the consistency of GitHub Actions metadata against a predefined verification policy.
+
+| Capability | Scope |
+| --- | --- |
+| Commit identity | Match the specified full commit SHA |
+| CI run identity | Match the exact run and latest attempt |
+| Test evidence | Check required job and step status |
+| Artifact metadata | Check the expected artifact exists, links to the run and commit, is nonempty and nonexpired |
+| Decision safety | Block on unknown, inconsistent or incomplete evidence |
+
+The skill is a standalone instruction package with a lightweight offline metadata consistency checker. It is not a hosted CI service, an autonomous coding agent or a release authorization system.
+
+## Verification approach
+
+1. A developer proposes a change.
+2. The test environment records CI metadata.
+3. The verifier checks the supplied metadata against an independently defined policy.
+4. A human reviews the result and decides whether further verification or approval is appropriate.
+
+The verifier fails closed if necessary evidence is missing. It never performs a merge, deployment, workflow rerun or financial transaction.
+
+## Status
+
+- Local synthetic tests: 33 passed, 0 failed in the release candidate test suite.
+- Internal read-only live CI metadata demonstration: completed for one selected run.
+- Independent external verification, artifact byte authentication, workflow integrity attestation and marketplace runtime compatibility: not yet verified.
+- Free pilot on a third-party marketplace: proposed, not yet released.
+
+These results do not establish software correctness, security certification or readiness for production. No release or usage rights are granted by this showcase.
+
+## Next steps
+
+We are preparing a limited pilot using authorized read-only GitHub access and synthetic or public test evidence. Future products may address developer planning, test preparation and multi-agent review, subject to technical validation.
+
+## About
+
+BaoXtra AI is an independent product development initiative focused on evidence-based automation.
+
+*Vietnamese summary:* BaoXtra phát triển công cụ AI hỗ trợ lập kế hoạch, kiểm thử và đối chiếu bằng chứng theo nguyên tắc chỉ đọc, fail-closed và con người phê duyệt. Bản CI Verifier Lite đang được thử nghiệm; chưa phát hành trên marketplace.
+
+This repository is a documentation-only showcase; proprietary implementation, operational infrastructure, internal repositories and credentials are not distributed here.
