@@ -23,7 +23,7 @@ The verifier blocks missing or inconsistent metadata. Offline matching does not 
 - A read-only internal metadata demonstration matched one selected run.
 - Independent verification and marketplace runtime compatibility are not yet verified.
 
-A free pilot was submitted to Agensi on 29 December 2026. The creator dashboard showed pending review; publication, security scan outcome and agent-runtime testing remain unverified. No live listing or download is provided here.
+The Agensi creator dashboard marked the free pilot Live on 29 December 2026. The actual public listing URL, detailed security scan outcome and agent-runtime behavior have not been independently verified. No package download is provided here; a verified listing link will be added when available.
 
 ## Safety constraints
 

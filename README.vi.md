@@ -16,7 +16,7 @@ BaoXtra phát triển các AI Skill chuyên biệt để hỗ trợ lập kế h
 | [Task DAG Planner Lite](docs/skill-catalog.md#task-dag-planner-lite-v100) | Lập thứ tự công việc, phát hiện vòng lặp | 18/18 dữ liệu giả lập |
 | [Evidence Checker Lite](docs/skill-catalog.md#evidence-checker-lite-v100) | So khớp bằng chứng với SHA-256 đã biết | 22/22 dữ liệu giả lập |
 
-CI Verifier Lite đã gửi xét duyệt miễn phí trên Agensi ngày 29/12/2026 và đang chờ duyệt theo dashboard Creator. Hai Skill còn lại đã chuẩn bị gói pilot; cả ba chưa có bản phát hành marketplace đã xác minh. Xem [danh mục](docs/skill-catalog.md) để chọn theo đầu vào, kết quả và giới hạn.
+CI Verifier Lite đã chuyển sang Live miễn phí trên dashboard Creator Agensi ngày 29/12/2026. Hai Skill còn lại đã chuẩn bị gói pilot, chưa đăng. Chưa kiểm chứng độc lập đường dẫn công khai hoặc khả năng chạy trên AI Agent. Xem [danh mục](docs/skill-catalog.md) để chọn theo đầu vào, kết quả và giới hạn.
 
 ## Sản phẩm đang thử nghiệm
 
@@ -30,7 +30,7 @@ Skill chỉ đọc, hỗ trợ đối chiếu metadata GitHub Actions với chí
 | Demo metadata CI thực tế, chỉ đọc | Đã thử một run nội bộ |
 | Xác thực nội dung artifact, toàn vẹn workflow, kiểm chứng độc lập | Chưa xác minh |
 | Tương thích runtime marketplace/AI Agent | Chưa xác minh |
-| Free pilot Agensi | Đã gửi xét duyệt 29/12/2026; chưa phát hành |
+| Free pilot Agensi | Live theo dashboard ngày 29/12/2026; chưa nghiệm thu runtime |
 
 Không xem các kết quả này là chứng nhận bảo mật hoặc nghiệm thu phần mềm hoàn chỉnh.
 

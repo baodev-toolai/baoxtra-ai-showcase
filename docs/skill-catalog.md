@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Tiếng Việt](../README.vi.md)
 
-Choose a standalone skill by the job you need to do. CI Verifier Lite: free pilot submitted 29 December 2026, pending review in the creator dashboard. Task DAG Planner Lite and Evidence Checker Lite: prepared pilot packages, not submitted. No live marketplace availability or compatibility is claimed.
+Choose a standalone skill by the job you need to do. CI Verifier Lite: free pilot marked Live in the Agensi creator dashboard on 29 December 2026. Task DAG Planner Lite and Evidence Checker Lite: prepared pilot packages, not submitted. Public listing URL and agent-runtime compatibility still require verification.
 
 | Skill | Input | Output | Status |
 | --- | --- | --- | --- |
