@@ -1,4 +1,8 @@
+<p align="center"><img src="assets/brand/core.png" alt="BaoXtra AI logo" width="128" height="128"></p>
+
 # BaoXtra AI | Product Showcase
+
+English · [Tiếng Việt](README.vi.md) · [CI Verifier Lite](docs/ci-verifier-lite.md) · [Brand assets](docs/brand.md)
 
 **Evidence-first workflows for AI-assisted software development.**
 
@@ -38,6 +42,16 @@ The verifier fails closed if necessary evidence is missing. It never performs a 
 
 These results do not establish software correctness, security certification or readiness for production. No release or usage rights are granted by this showcase.
 
+## Product family
+
+| Module | Purpose | Availability |
+| --- | --- | --- |
+| <img src="assets/brand/verifier.png" width="32" alt=""> **CI Verifier Lite** | Read-only CI metadata consistency | Release candidate; marketplace pilot not released |
+| <img src="assets/brand/developer.png" width="32" alt=""> Developer | Structured planning and code-review workflow | Roadmap |
+| <img src="assets/brand/tester.png" width="32" alt=""> Tester | Test plans and evidence preparation | Roadmap |
+| <img src="assets/brand/council.png" width="32" alt=""> AI Council | Multi-agent review coordination | Roadmap |
+| <img src="assets/brand/skills.png" width="32" alt=""> AI Skills | Proposed distribution of selected standalone skills | Roadmap |
+
 ## Next steps
 
 We are preparing a limited pilot using authorized read-only GitHub access and synthetic or public test evidence. Future products may address developer planning, test preparation and multi-agent review, subject to technical validation.
@@ -48,4 +62,4 @@ BaoXtra AI is an independent product development initiative focused on evidence-
 
 *Vietnamese summary:* BaoXtra phát triển công cụ AI hỗ trợ lập kế hoạch, kiểm thử và đối chiếu bằng chứng theo nguyên tắc chỉ đọc, fail-closed và con người phê duyệt. Bản CI Verifier Lite đang được thử nghiệm; chưa phát hành trên marketplace.
 
-This repository is a documentation-only showcase; proprietary implementation, operational infrastructure, internal repositories and credentials are not distributed here.
+This repository is a documentation-only showcase; proprietary implementation, operational infrastructure, internal repositories and credentials are not distributed here. Only public product descriptions and selected brand artwork are included. Source code and commercial skill packages are not published in this repository.
