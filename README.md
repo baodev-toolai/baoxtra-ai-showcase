@@ -18,6 +18,19 @@ BaoXtra develops modular AI skills designed to help developers inspect plans, te
 
 All three Lite v1.0.0 skills are available as free pilots on Agensi, verified on 30 December 2026: [CI Verifier Lite](https://agensi.io/skills/baoxtra-ci-verifier-lite), [Task DAG Planner Lite](https://agensi.io/skills/baoxtra-task-dag-planner-lite), and [Evidence Checker Lite](https://agensi.io/skills/baoxtra-evidence-checker-lite). Actual agent-runtime compatibility is still under evaluation. See the [catalog](docs/skill-catalog.md) for prerequisites, examples and limitations.
 
+## Paid Early Access skills on Agensi
+
+As of 30 December 2026, the [BaoXtra creator profile](https://agensi.io/creators/baoxtra-dev) lists seven public skills: three free Lite pilots and four paid Early Access skills. The marketplace reports the four paid listings live and approved. Prices below are one-time USD prices at this snapshot.
+
+| Skill | Version | Use it for | Local tests passed | Price |
+| --- | --- | --- | --- | --- |
+| [BaoXtra CI Verifier PRO](https://agensi.io/skills/baoxtra-ci-verifier-pro) | 0.2.0 | Compare supplied CI metadata; experimental public GitHub reader | 44/44 | $9.99 |
+| [BaoXtra Task DAG Planner PRO](https://agensi.io/skills/baoxtra-task-dag-planner-pro) | 0.1.0 | Dependency order, critical path, proposed cost and role schedule | 32/32 | $14.99 |
+| [BaoXtra Evidence Checker PRO](https://agensi.io/skills/baoxtra-evidence-checker-pro) | 0.1.0 | Offline integrity of supplied manifests, bytes and declared test outcomes | 44/44 | $9.99 |
+| [BaoXtra Test Plan Generator](https://agensi.io/skills/baoxtra-test-plan-generator) | 0.1.0 | Prioritized cases and requirement traceability; tests remain NOT_RUN | 16/16 | $4.99 |
+
+All four paid packages passed 136/136 local synthetic or mocked tests in total; their isolated buyer-package sample and negative/gap smoke checks matched expectations (8/8). Marketplace approval is not a security certification or independent technical acceptance. Customer agent-runtime compatibility and the CI Verifier PRO public API adapter's live integration remain unverified. None authorizes code execution on a customer's behalf, merge or release. The full multi-agent Core and a combined bundle are not distributed here.
+
 ## Product in development
 
 ### BaoXtra CI Verifier Lite v1.0.0
@@ -60,16 +73,16 @@ These results do not establish software correctness, security certification or r
 | <img src="assets/brand/developer.png" width="32" alt=""> Developer | Structured planning and code-review workflow | Roadmap |
 | <img src="assets/brand/tester.png" width="32" alt=""> Tester | Test plans and evidence preparation | Roadmap |
 | <img src="assets/brand/council.png" width="32" alt=""> AI Council | Multi-agent review coordination | Roadmap |
-| <img src="assets/brand/skills.png" width="32" alt=""> AI Skills | Distribution of selected standalone skills | Three free Lite pilots live; broader distribution on roadmap |
+| <img src="assets/brand/skills.png" width="32" alt=""> AI Skills | Distribution of selected standalone skills | Three free Lite and four paid Early Access listings live; broader distribution on roadmap |
 
 ## Next steps
 
-We have launched a limited pilot (creator dashboard) using authorized read-only GitHub access and synthetic or public test evidence. Standalone dependency planning and offline evidence checking pilots are now live as free listings; marketplace agent-runtime testing is pending. Full developer, tester and multi-agent orchestration products remain on the roadmap.
+We have launched a limited pilot (creator dashboard) using authorized read-only GitHub access and synthetic or public test evidence. All seven standalone skills are live on Agensi, including four paid Early Access packages; customer agent-runtime testing is pending. Full developer, tester and multi-agent orchestration products remain on the roadmap.
 
 ## About
 
 BaoXtra AI is an independent product development initiative focused on evidence-based automation.
 
-*Vietnamese summary:* BaoXtra phát triển công cụ AI hỗ trợ lập kế hoạch, kiểm thử và đối chiếu bằng chứng theo nguyên tắc chỉ đọc, fail-closed và con người phê duyệt. Cả ba Skill Lite v1.0.0 đã có bản thử miễn phí trên Agensi; chưa nghiệm thu runtime trên AI Agent.
+*Vietnamese summary:* BaoXtra phát triển công cụ AI hỗ trợ lập kế hoạch, kiểm thử và đối chiếu bằng chứng theo nguyên tắc chỉ đọc, fail-closed và con người phê duyệt. Ba Skill Lite miễn phí và bốn Skill trả phí Early Access đã Live trên Agensi; chưa nghiệm thu runtime trên AI Agent.
 
 This repository is a documentation-only showcase; proprietary implementation, operational infrastructure, internal repositories and credentials are not distributed here. Only public product descriptions and selected brand artwork are included. Source code and commercial skill packages are not published in this repository.
