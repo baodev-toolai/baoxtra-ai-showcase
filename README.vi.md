@@ -18,6 +18,19 @@ BaoXtra phát triển các AI Skill chuyên biệt để hỗ trợ lập kế h
 
 Cả ba Skill Lite v1.0.0 đã có bản thử miễn phí trên Agensi, đối chiếu ngày 30/12/2026: [CI Verifier Lite](https://agensi.io/skills/baoxtra-ci-verifier-lite), [Task DAG Planner Lite](https://agensi.io/skills/baoxtra-task-dag-planner-lite) và [Evidence Checker Lite](https://agensi.io/skills/baoxtra-evidence-checker-lite). Chưa nghiệm thu khả năng chạy trên AI Agent. Xem [danh mục](docs/skill-catalog.md) để chọn theo đầu vào, kết quả và giới hạn.
 
+## Skill trả phí Early Access trên Agensi
+
+Đối chiếu ngày 30/12/2026, [gian hàng BaoXtra](https://agensi.io/creators/baoxtra-dev) đã công khai 7 Skill: 3 Lite miễn phí và 4 Early Access trả phí. Agensi báo cả 4 gói trả phí đã Live và được duyệt. Giá tại thời điểm kiểm tra là USD, thanh toán một lần.
+
+| Skill | Phiên bản | Nhu cầu | Test cục bộ đạt | Giá |
+| --- | --- | --- | --- | --- |
+| [BaoXtra CI Verifier PRO](https://agensi.io/skills/baoxtra-ci-verifier-pro) | 0.2.0 | Đối chiếu metadata CI, bộ đọc GitHub công khai thử nghiệm | 44/44 | $9.99 |
+| [BaoXtra Task DAG Planner PRO](https://agensi.io/skills/baoxtra-task-dag-planner-pro) | 0.1.0 | Đồ thị công việc, đường găng, lịch và chi phí ước tính | 32/32 | $14.99 |
+| [BaoXtra Evidence Checker PRO](https://agensi.io/skills/baoxtra-evidence-checker-pro) | 0.1.0 | Đối chiếu manifest, SHA-256 và kết quả kiểm thử được khai báo | 44/44 | $9.99 |
+| [BaoXtra Test Plan Generator](https://agensi.io/skills/baoxtra-test-plan-generator) | 0.1.0 | Lập kế hoạch kiểm thử và truy xuất yêu cầu; test ở trạng thái NOT_RUN | 16/16 | $4.99 |
+
+Tổng 136/136 ca kiểm thử cục bộ giả lập hoặc mock đạt; 8/8 ca chạy mẫu và đối chứng trên bản phân phối độc lập đúng kỳ vọng. Agensi duyệt đăng bán không phải chứng nhận bảo mật hay nghiệm thu kỹ thuật độc lập. Chưa xác minh khả năng chạy trong Agent của khách hàng và tích hợp API công khai thực tế của CI Verifier PRO. Các Skill không tự cấp quyền chạy mã, merge hoặc phát hành. Không phân phối Core hoặc Bundle kết hợp tại repo này.
+
 ## Sản phẩm đang thử nghiệm
 
 ### BaoXtra CI Verifier Lite V1.0.0
@@ -42,7 +55,7 @@ Không xem các kết quả này là chứng nhận bảo mật hoặc nghiệm 
 | <img src="assets/brand/tester.png" width="32" alt=""> Tester | Chuẩn bị kế hoạch kiểm thử (lộ trình) |
 | <img src="assets/brand/verifier.png" width="32" alt=""> Verifier | Đối chiếu metadata CI (bản thử nghiệm) |
 | <img src="assets/brand/council.png" width="32" alt=""> AI Council | Điều phối đánh giá đa AI (lộ trình) |
-| <img src="assets/brand/skills.png" width="32" alt=""> AI Skills | Phân phối Skill độc lập được lựa chọn (3 bản Lite miễn phí đã đăng; mở rộng theo lộ trình) |
+| <img src="assets/brand/skills.png" width="32" alt=""> AI Skills | Phân phối Skill độc lập được lựa chọn (3 Lite miễn phí và 4 Early Access trả phí đã Live; mở rộng theo lộ trình) |
 
 ## Nguyên tắc
 
