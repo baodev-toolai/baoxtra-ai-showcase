@@ -16,7 +16,7 @@ BaoXtra phát triển các AI Skill chuyên biệt để hỗ trợ lập kế h
 | [Task DAG Planner Lite](docs/skill-catalog.md#task-dag-planner-lite-v100) | Lập thứ tự công việc, phát hiện vòng lặp | 18/18 dữ liệu giả lập |
 | [Evidence Checker Lite](docs/skill-catalog.md#evidence-checker-lite-v100) | So khớp bằng chứng với SHA-256 đã biết | 22/22 dữ liệu giả lập |
 
-[CI Verifier Lite miễn phí trên Agensi](https://www.agensi.io/skills/baoxtra-ci-verifier-lite) đã được kiểm tra trang công khai ngày 29/12/2026. Trang hiển thị quét bảo mật đạt; chưa nghiệm thu chạy trên AI Agent. Hai Skill còn lại đã chuẩn bị gói pilot, chưa đăng. Xem [danh mục](docs/skill-catalog.md) để chọn theo đầu vào, kết quả và giới hạn.
+Cả ba Skill Lite v1.0.0 đã có bản thử miễn phí trên Agensi, đối chiếu ngày 30/12/2026: [CI Verifier Lite](https://agensi.io/skills/baoxtra-ci-verifier-lite), [Task DAG Planner Lite](https://agensi.io/skills/baoxtra-task-dag-planner-lite) và [Evidence Checker Lite](https://agensi.io/skills/baoxtra-evidence-checker-lite). Chưa nghiệm thu khả năng chạy trên AI Agent. Xem [danh mục](docs/skill-catalog.md) để chọn theo đầu vào, kết quả và giới hạn.
 
 ## Sản phẩm đang thử nghiệm
 
@@ -30,7 +30,7 @@ Skill chỉ đọc, hỗ trợ đối chiếu metadata GitHub Actions với chí
 | Demo metadata CI thực tế, chỉ đọc | Đã thử một run nội bộ |
 | Xác thực nội dung artifact, toàn vẹn workflow, kiểm chứng độc lập | Chưa xác minh |
 | Tương thích runtime marketplace/AI Agent | Chưa xác minh |
-| Free pilot Agensi | [Live trên Agensi](https://www.agensi.io/skills/baoxtra-ci-verifier-lite), 29/12/2026; chưa nghiệm thu runtime |
+| Free pilot Agensi | [Live trên Agensi](https://www.agensi.io/skills/baoxtra-ci-verifier-lite), 29/12/2026; nền tảng báo quét bảo mật đạt; chưa nghiệm thu runtime |
 
 Không xem các kết quả này là chứng nhận bảo mật hoặc nghiệm thu phần mềm hoàn chỉnh.
 
@@ -42,7 +42,7 @@ Không xem các kết quả này là chứng nhận bảo mật hoặc nghiệm 
 | <img src="assets/brand/tester.png" width="32" alt=""> Tester | Chuẩn bị kế hoạch kiểm thử (lộ trình) |
 | <img src="assets/brand/verifier.png" width="32" alt=""> Verifier | Đối chiếu metadata CI (bản thử nghiệm) |
 | <img src="assets/brand/council.png" width="32" alt=""> AI Council | Điều phối đánh giá đa AI (lộ trình) |
-| <img src="assets/brand/skills.png" width="32" alt=""> AI Skills | Phân phối Skill độc lập được lựa chọn (lộ trình) |
+| <img src="assets/brand/skills.png" width="32" alt=""> AI Skills | Phân phối Skill độc lập được lựa chọn (3 bản Lite miễn phí đã đăng; mở rộng theo lộ trình) |
 
 ## Nguyên tắc
 
