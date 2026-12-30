@@ -2,7 +2,9 @@
 
 [Home](../README.md) · [Tiếng Việt](../README.vi.md)
 
-Choose a standalone skill by the job you need to do. [CI Verifier Lite — free Agensi pilot](https://www.agensi.io/skills/baoxtra-ci-verifier-lite): public listing verified 29 December 2026, with platform-reported security scan pass. Task DAG Planner Lite and Evidence Checker Lite: prepared pilot packages, not submitted. Agent-runtime compatibility still requires verification.
+Choose a standalone skill by the job you need to do. All three Lite v1.0.0 skills are available as free pilots on Agensi, verified on 30 December 2026: [CI Verifier Lite](https://agensi.io/skills/baoxtra-ci-verifier-lite), [Task DAG Planner Lite](https://agensi.io/skills/baoxtra-task-dag-planner-lite), and [Evidence Checker Lite](https://agensi.io/skills/baoxtra-evidence-checker-lite). Marketplace agent-runtime compatibility still requires verification.
+
+**Tiếng Việt:** Cả ba Skill Lite v1.0.0 đã có bản thử miễn phí trên Agensi. Chưa nghiệm thu khả năng chạy trên AI Agent.
 
 | Skill | Input | Output | Status |
 | --- | --- | --- | --- |
@@ -11,6 +13,8 @@ Choose a standalone skill by the job you need to do. [CI Verifier Lite — free 
 | [Evidence Checker Lite](#evidence-checker-lite-v100) | Expected digest, observed metadata and supplied log bytes | Offline match or BLOCKED | 22/22 synthetic CLI cases |
 
 ## Task DAG Planner Lite v1.0.0
+
+[View the free pilot on Agensi](https://agensi.io/skills/baoxtra-task-dag-planner-lite)
 
 <img src="../assets/brand/developer.png" width="72" alt="Planning icon">
 
@@ -26,6 +30,8 @@ Choose a standalone skill by the job you need to do. [CI Verifier Lite — free 
 
 ## Evidence Checker Lite v1.0.0
 
+[View the free pilot on Agensi](https://agensi.io/skills/baoxtra-evidence-checker-lite)
+
 <img src="../assets/brand/verifier.png" width="72" alt="Verification icon">
 
 **For:** reviewers checking whether supplied test evidence matches a separately controlled expected task identity, commit SHA and log digest.
@@ -40,8 +46,8 @@ Choose a standalone skill by the job you need to do. [CI Verifier Lite — free 
 
 ## Evaluation and distribution
 
-The two new Lite pilots were implemented as standalone helpers inspired by existing product capabilities. Their local synthetic CLI suites passed 18/18 and 22/22 respectively. Independent review and testing within an actual marketplace agent runtime are pending. The existing CI Verifier pilot has its own evaluation scope. None of the three is a production certification.
+The two new Lite pilots were implemented as standalone helpers inspired by existing product capabilities. Their local synthetic CLI suites passed 18/18 and 22/22 respectively. Independent review and testing within an actual marketplace agent runtime are pending. The CI Verifier Lite pilot passed 33 local synthetic cases and completed one read-only CI metadata demonstration; its evaluation scope is described separately. None of the three is a production certification.
 
-This public repository contains descriptions, synthetic examples, and brand artwork only. No downloadable commercial package, implementation, private log, credentials, or private repository is provided. Marketplace links may be added after creator approval and actual publication.
+This public repository contains descriptions, synthetic examples, and brand artwork only. No downloadable commercial package, implementation, private log, credentials, or private repository is provided. Marketplace links point to the three published free Lite pilots.
 
 Full Developer, Tester, AI Council and orchestration modules remain in development or under evaluation, rather than being advertised as finished skills.
