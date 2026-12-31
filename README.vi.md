@@ -29,7 +29,9 @@ Cả ba Skill Lite v1.0.0 đã có bản thử miễn phí trên Agensi, đối 
 | [BaoXtra Evidence Checker PRO](https://agensi.io/skills/baoxtra-evidence-checker-pro) | 0.1.0 | Đối chiếu manifest, SHA-256 và kết quả kiểm thử được khai báo | 44/44 | $9.99 |
 | [BaoXtra Test Plan Generator](https://agensi.io/skills/baoxtra-test-plan-generator) | 0.1.0 | Lập kế hoạch kiểm thử và truy xuất yêu cầu; test ở trạng thái NOT_RUN | 16/16 | $4.99 |
 
-Tổng 136/136 ca kiểm thử cục bộ giả lập hoặc mock đạt; 8/8 ca chạy mẫu và đối chứng trên bản phân phối độc lập đúng kỳ vọng. Agensi duyệt đăng bán không phải chứng nhận bảo mật hay nghiệm thu kỹ thuật độc lập. Chưa xác minh khả năng chạy trong Agent của khách hàng và tích hợp API công khai thực tế của CI Verifier PRO. Các Skill không tự cấp quyền chạy mã, merge hoặc phát hành. Không phân phối Core hoặc Bundle kết hợp tại repo này.
+Tổng 136/136 ca kiểm thử cục bộ giả lập hoặc mock đạt; 8/8 ca chạy mẫu và đối chứng trên bản phân phối độc lập đúng kỳ vọng. Agensi duyệt đăng bán không phải chứng nhận bảo mật hay nghiệm thu kỹ thuật độc lập. Chưa xác minh khả năng chạy trong Agent của khách hàng và tích hợp API công khai thực tế của CI Verifier PRO. Các Skill không tự cấp quyền chạy mã, merge hoặc phát hành. Không phân phối Core hoặc các gói Skill thương mại tại repo này.
+
+**Gói kết hợp:** [BaoXtra Developer Review Toolkit](https://www.agensi.io/bundles/baoxtra-developer-review-toolkit) đã Live trên Agensi ngày 31/12/2026. Thanh toán một lần **$29.99** cho 4 Skill Early Access độc lập (giá mua lẻ $39.96; tiết kiệm $9.97, khoảng 25%). Ba Skill Lite miễn phí được ghim trong mục Start here của gian hàng. Đây là gói mua chung, không phải pipeline điều phối tích hợp đã được kiểm thử.
 
 ## Sản phẩm đang thử nghiệm
 
