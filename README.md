@@ -29,7 +29,9 @@ As of 30 December 2026, the [BaoXtra creator profile](https://agensi.io/creators
 | [BaoXtra Evidence Checker PRO](https://agensi.io/skills/baoxtra-evidence-checker-pro) | 0.1.0 | Offline integrity of supplied manifests, bytes and declared test outcomes | 44/44 | $9.99 |
 | [BaoXtra Test Plan Generator](https://agensi.io/skills/baoxtra-test-plan-generator) | 0.1.0 | Prioritized cases and requirement traceability; tests remain NOT_RUN | 16/16 | $4.99 |
 
-All four paid packages passed 136/136 local synthetic or mocked tests in total; their isolated buyer-package sample and negative/gap smoke checks matched expectations (8/8). Marketplace approval is not a security certification or independent technical acceptance. Customer agent-runtime compatibility and the CI Verifier PRO public API adapter's live integration remain unverified. None authorizes code execution on a customer's behalf, merge or release. The full multi-agent Core and a combined bundle are not distributed here.
+All four paid packages passed 136/136 local synthetic or mocked tests in total; their isolated buyer-package sample and negative/gap smoke checks matched expectations (8/8). Marketplace approval is not a security certification or independent technical acceptance. Customer agent-runtime compatibility and the CI Verifier PRO public API adapter's live integration remain unverified. None authorizes code execution on a customer's behalf, merge or release. The full multi-agent Core and commercial skill packages are not distributed in this repository.
+
+**Bundle:** [BaoXtra Developer Review Toolkit](https://www.agensi.io/bundles/baoxtra-developer-review-toolkit) is live on Agensi as of 31 December 2026. One payment of **$29.99** includes all four standalone Early Access paid skills ($39.96 separately; save $9.97, approximately 25%). The three free Lite skills are featured in the creator profile's Start here collection. The bundle is a marketplace purchase option, not a tested integrated orchestration pipeline.
 
 ## Product in development
 
