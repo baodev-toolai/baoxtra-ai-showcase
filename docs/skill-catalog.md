@@ -2,32 +2,36 @@
 
 [Home](../README.md) · [Tiếng Việt](../README.vi.md)
 
-Choose a standalone skill by the job you need to do. All three Lite v1.0.0 skills are available as free pilots on Agensi, verified on 30 December 2026: [CI Verifier Lite](https://agensi.io/skills/baoxtra-ci-verifier-lite), [Task DAG Planner Lite](https://agensi.io/skills/baoxtra-task-dag-planner-lite), and [Evidence Checker Lite](https://agensi.io/skills/baoxtra-evidence-checker-lite). Marketplace agent-runtime compatibility still requires verification.
+Choose a standalone skill by the job you need to do. All three Lite v1.0.2 skills are available as free pilots on Agensi, verified on 1 January 2027: [CI Verifier Lite](https://agensi.io/skills/baoxtra-ci-verifier-lite), [Task DAG Planner Lite](https://agensi.io/skills/baoxtra-task-dag-planner-lite), and [Evidence Checker Lite](https://agensi.io/skills/baoxtra-evidence-checker-lite). Marketplace agent-runtime compatibility still requires verification.
 
-**Tiếng Việt:** Cả ba Skill Lite v1.0.0 đã có bản thử miễn phí trên Agensi. Chưa nghiệm thu khả năng chạy trên AI Agent.
+**Tiếng Việt:** Cả ba Skill Lite v1.0.2 đã có bản thử miễn phí trên Agensi. Chưa nghiệm thu khả năng chạy trên AI Agent.
 
-| Skill | Input | Output | Status |
+| Skill | Input | Output | Prior-release status |
 | --- | --- | --- | --- |
 | [CI Verifier Lite](ci-verifier-lite.md) | GitHub Actions metadata and independent policy | Metadata consistency verdict | 33/33 local cases; one read-only demo |
-| [Task DAG Planner Lite](#task-dag-planner-lite-v100) | Explicit task dependencies | Ordered tasks, parallel waves, or BLOCKED | 18/18 synthetic CLI cases |
-| [Evidence Checker Lite](#evidence-checker-lite-v100) | Expected digest, observed metadata and supplied log bytes | Offline match or BLOCKED | 22/22 synthetic CLI cases |
+| [Task DAG Planner Lite](#task-dag-planner-lite-v102) | Explicit task dependencies | Ordered tasks, parallel waves, or BLOCKED | 18/18 synthetic CLI cases |
+| [Evidence Checker Lite](#evidence-checker-lite-v102) | Expected digest, observed metadata and supplied log bytes | Offline match or BLOCKED | 22/22 synthetic CLI cases |
 
 ## Paid Early Access skills on Agensi
 
-As of 30 December 2026, the [BaoXtra creator profile](https://agensi.io/creators/baoxtra-dev) lists seven public skills: three free Lite pilots and four paid Early Access skills. The marketplace reports the four paid listings live and approved. Prices below are one-time USD prices at this snapshot.
+As of 1 January 2027, the [BaoXtra creator profile](https://agensi.io/creators/baoxtra-dev) lists seven public skills: three free Lite pilots and four paid Early Access skills. The creator dashboard reports all seven listings live and approved, with no pending updates. Prices below are one-time USD prices at this snapshot.
 
-| Skill | Version | Use it for | Local tests passed | Price |
+| Skill | Version | Use it for | Prior-release local tests passed | Price |
 | --- | --- | --- | --- | --- |
-| [BaoXtra CI Verifier PRO](https://agensi.io/skills/baoxtra-ci-verifier-pro) | 0.2.0 | Compare supplied CI metadata; experimental public GitHub reader | 44/44 | $9.99 |
-| [BaoXtra Task DAG Planner PRO](https://agensi.io/skills/baoxtra-task-dag-planner-pro) | 0.1.0 | Dependency order, critical path, proposed cost and role schedule | 32/32 | $14.99 |
-| [BaoXtra Evidence Checker PRO](https://agensi.io/skills/baoxtra-evidence-checker-pro) | 0.1.0 | Offline integrity of supplied manifests, bytes and declared test outcomes | 44/44 | $9.99 |
-| [BaoXtra Test Plan Generator](https://agensi.io/skills/baoxtra-test-plan-generator) | 0.1.0 | Prioritized cases and requirement traceability; tests remain NOT_RUN | 16/16 | $4.99 |
+| [BaoXtra CI Verifier PRO](https://agensi.io/skills/baoxtra-ci-verifier-pro) | 0.2.2 | Compare supplied CI metadata; experimental public GitHub reader | 44/44 | $9.99 |
+| [BaoXtra Task DAG Planner PRO](https://agensi.io/skills/baoxtra-task-dag-planner-pro) | 0.1.2 | Dependency order, critical path, proposed cost and role schedule | 32/32 | $14.99 |
+| [BaoXtra Evidence Checker PRO](https://agensi.io/skills/baoxtra-evidence-checker-pro) | 0.1.2 | Offline integrity of supplied manifests, bytes and declared test outcomes | 44/44 | $9.99 |
+| [BaoXtra Test Plan Generator](https://agensi.io/skills/baoxtra-test-plan-generator) | 0.1.2 | Prioritized cases and requirement traceability; tests remain NOT_RUN | 16/16 | $4.99 |
 
-All four paid packages passed 136/136 local synthetic or mocked tests in total; their isolated buyer-package sample and negative/gap smoke checks matched expectations (8/8). Marketplace approval is not a security certification or independent technical acceptance. Customer agent-runtime compatibility and the CI Verifier PRO public API adapter's live integration remain unverified. None authorizes code execution on a customer's behalf, merge or release. The full multi-agent Core and a combined bundle are not distributed here.
+The prior paid releases (CI PRO 0.2.0; other paid skills 0.1.0) passed 136/136 local synthetic or mocked tests in total; their isolated buyer-package sample and negative/gap smoke checks matched expectations (8/8). Marketplace approval is not a security certification or independent technical acceptance. Customer agent-runtime compatibility and the CI Verifier PRO public API adapter's live integration remain unverified. None authorizes code execution on a customer's behalf, merge or release. The full multi-agent Core and commercial skill packages are not distributed in this repository.
+
+**Bundle:** [BaoXtra Developer Review Toolkit](https://www.agensi.io/bundles/baoxtra-developer-review-toolkit) is live on Agensi as of 31 December 2026. One payment of **$29.99** includes all four standalone Early Access paid skills ($39.96 separately; save $9.97, approximately 25%). The three free Lite skills are featured in the creator profile's Start here collection. The bundle is a marketplace purchase option, not a tested integrated orchestration pipeline.
 
 **Tiếng Việt:** Bốn Skill trả phí đã Live; giá và phiên bản như bảng. Xem [README tiếng Việt](../README.vi.md) để biết mục đích và giới hạn. Chưa xác minh runtime thực tế hoặc nghiệm thu độc lập.
 
-## Task DAG Planner Lite v1.0.0
+<a id="task-dag-planner-lite-v100"></a>
+
+## Task DAG Planner Lite v1.0.2
 
 [View the free pilot on Agensi](https://agensi.io/skills/baoxtra-task-dag-planner-lite)
 
@@ -43,7 +47,9 @@ All four paid packages passed 136/136 local synthetic or mocked tests in total; 
 
 **Tiếng Việt:** Kiểm tra quan hệ phụ thuộc, sắp xếp thứ tự công việc và nhóm có thể chạy song song theo đồ thị. Chỉ lập kế hoạch; cần con người duyệt.
 
-## Evidence Checker Lite v1.0.0
+<a id="evidence-checker-lite-v100"></a>
+
+## Evidence Checker Lite v1.0.2
 
 [View the free pilot on Agensi](https://agensi.io/skills/baoxtra-evidence-checker-lite)
 
@@ -61,7 +67,7 @@ All four paid packages passed 136/136 local synthetic or mocked tests in total; 
 
 ## Evaluation and distribution
 
-The two new Lite pilots were implemented as standalone helpers inspired by existing product capabilities. Their local synthetic CLI suites passed 18/18 and 22/22 respectively. Independent review and testing within an actual marketplace agent runtime are pending. The CI Verifier Lite pilot passed 33 local synthetic cases and completed one read-only CI metadata demonstration; its evaluation scope is described separately. None of the three is a production certification.
+The initial Lite 1.0.0 pilots were implemented as standalone helpers inspired by existing product capabilities. Their local synthetic CLI suites passed 18/18 and 22/22 respectively. Independent review and testing within an actual marketplace agent runtime are pending. The initial CI Verifier Lite 1.0.0 pilot passed 33 local synthetic cases and completed one read-only CI metadata demonstration; its evaluation scope is described separately. None of the three is a production certification.
 
 This public repository contains descriptions, synthetic examples, and brand artwork only. No downloadable commercial package, implementation, private log, credentials, or private repository is provided. Marketplace links point to all seven published standalone skills: three free Lite pilots and four paid Early Access listings.
 
